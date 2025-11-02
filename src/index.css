@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+    --color-main-bg: #f8f7f1;
+}
